@@ -42,5 +42,7 @@ $status = isset($_GET["status"]) ? $_GET["status"] : "";
         <option value="Tenaga Kependidikan">Tenaga Kependidikan</option>
     </select>
     <label for="alamat">Alamat</label>
-    <textarea id="alamat" name="alamat" rows="4"></textarea>
-    <button type="submit">Daftar</button>
+    <textarea id="alamat" name="alamat" rows="4"></textarea><br>
+    <button type="submit">Daftar</button><br>
+
+    <a href="data.php">Lihat Data Anggota</a>
